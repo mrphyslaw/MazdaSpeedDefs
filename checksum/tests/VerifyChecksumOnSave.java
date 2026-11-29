@@ -159,8 +159,8 @@ public final class VerifyChecksumOnSave {
     }
     static void checkRegions(boolean negativeControl) throws Exception {
         int[] probes;
-        String stem = xml.getFileName().toString();
-        if (stem.equals("L3CGEE000.xml")) probes = new int[]{0x8000, 0x30000, 0x50000, 0xBFFF0};
+        boolean splitCoverage = ranges.length == 2;
+        if (splitCoverage) probes = new int[]{0x8000, 0x30000, 0x50000, 0xBFFF0};
         else probes = new int[]{0x50000, 0xFFF00};
         for (int probe : probes) {
             byte[] edited = original.clone(); edited[probe] ^= 1;
@@ -188,7 +188,7 @@ public final class VerifyChecksumOnSave {
         diskRoundTrip(rom, edited, "combined calibration and covered-region edit");
         cell(t).setBinValue(old); rom.getBinary()[probes[0]] ^= 1;
         restore(rom, "combined restoration");
-        int[] outside = stem.equals("L3CGEE000.xml") ? new int[]{0x2000, 0x1D000, 0xC8000} : new int[]{0x6000};
+        int[] outside = splitCoverage ? new int[]{0x2000, 0x1D000, 0xC8000} : new int[]{0x6000};
         for (int probe : outside) {
             byte[] uncovered = original.clone(); uncovered[probe] ^= 1;
             need(sum(uncovered) == TARGET, "Uncovered checksum probe is inside checksum coverage");
