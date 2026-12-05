@@ -1019,33 +1019,33 @@
       </table>
       <description>Adjusts the requested fan output for battery voltage.</description>
     </table>
-    <table type="1D" name="Fan Coolant Threshold - Low" category="Fan Control" storageaddress="0x92DC" storagetype="float" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Threshold - Low" category="Fan Control" storageaddress="0x92DC" storagetype="float" endian="big" sizex="1" userlevel="1">
       <scaling units="degF" expression="x*1.8+(32)" to_byte="(x-(32))/1.8" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <description>Coolant temperature where the low fan qualification turns on. Stored as degrees C from raw counts times 0.625 minus 40, shown in Fahrenheit. It turns off after coolant falls by the low hysteresis. Two other comparisons must also pass.</description>
+      <description>Intake-air temperature where the low fan qualification turns on. Stored as degrees C from raw counts times 0.625 minus 40, shown in Fahrenheit. It turns off after intake-air temperature falls by the low hysteresis. Absolute load and vehicle speed must also pass.</description>
     </table>
-    <table type="1D" name="Fan Coolant Threshold Hysteresis - Low" category="Fan Control" storageaddress="0x92E0" storagetype="float" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Threshold Hysteresis - Low" category="Fan Control" storageaddress="0x92E0" storagetype="float" endian="big" sizex="1" userlevel="1">
       <scaling units="F change" expression="x*1.8+(0)" to_byte="(x-(0))/1.8" format="0.0000" fineincrement="0.01" coarseincrement="0.1" />
-      <description>Coolant drop below the low threshold needed to turn that qualification off.</description>
+      <description>Intake-air temperature drop below the low threshold needed to turn that qualification off.</description>
     </table>
-    <table type="1D" name="Fan Coolant Qualification Hold - Low" category="Fan Control" storageaddress="0x92AA" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Qualification Hold - Low" category="Fan Control" storageaddress="0x92AA" storagetype="uint16" endian="big" sizex="1" userlevel="1">
       <scaling units="s" expression="x*0.4+(0)" to_byte="(x-(0))/0.4" format="0.0" fineincrement="0.4" coarseincrement="2" />
       <description>How long the low qualification must stay on. Reloads while it is off and counts down every 400 ms while it stays on.</description>
     </table>
-    <table type="1D" name="Fan Coolant Threshold - High" category="Fan Control" storageaddress="0x92E4" storagetype="float" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Threshold - High" category="Fan Control" storageaddress="0x92E4" storagetype="float" endian="big" sizex="1" userlevel="1">
       <scaling units="degF" expression="x*1.8+(32)" to_byte="(x-(32))/1.8" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <description>Coolant temperature where the high fan qualification turns on. Stored as degrees C from raw counts times 0.625 minus 40, shown in Fahrenheit. It turns off after coolant falls by the high hysteresis. Two other comparisons must also pass.</description>
+      <description>Intake-air temperature where the high fan qualification turns on. Stored as degrees C from raw counts times 0.625 minus 40, shown in Fahrenheit. It turns off after intake-air temperature falls by the high hysteresis. Absolute load and vehicle speed must also pass.</description>
     </table>
-    <table type="1D" name="Fan Coolant Threshold Hysteresis - High" category="Fan Control" storageaddress="0x92E8" storagetype="float" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Threshold Hysteresis - High" category="Fan Control" storageaddress="0x92E8" storagetype="float" endian="big" sizex="1" userlevel="1">
       <scaling units="F change" expression="x*1.8+(0)" to_byte="(x-(0))/1.8" format="0.0000" fineincrement="0.01" coarseincrement="0.1" />
-      <description>Coolant drop below the high threshold needed to turn that qualification off.</description>
+      <description>Intake-air temperature drop below the high threshold needed to turn that qualification off.</description>
     </table>
-    <table type="1D" name="Fan Coolant Qualification Hold - High" category="Fan Control" storageaddress="0x92AC" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Qualification Hold - High" category="Fan Control" storageaddress="0x92AC" storagetype="uint16" endian="big" sizex="1" userlevel="1">
       <scaling units="s" expression="x*0.4+(0)" to_byte="(x-(0))/0.4" format="0.0" fineincrement="0.4" coarseincrement="2" />
       <description>How long the high qualification must stay on. Reloads while it is off and counts down every 400 ms while it stays on.</description>
     </table>
-    <table type="1D" name="Fan Coolant Qualification Hold - Follow" category="Fan Control" storageaddress="0x92A8" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+    <table type="1D" name="Fan Intake Air Qualification Hold - Follow" category="Fan Control" storageaddress="0x92A8" storagetype="uint16" endian="big" sizex="1" userlevel="1">
       <scaling units="s" expression="x*0.4+(0)" to_byte="(x-(0))/0.4" format="0.0" fineincrement="0.4" coarseincrement="2" />
-      <description>Reloads while either coolant qualification hold is still counting. Once both have reached zero, it counts down every 400 ms.</description>
+      <description>Reloads while either intake-air qualification hold is still counting. Once both have reached zero, it counts down every 400 ms.</description>
     </table>
     <table type="1D" name="Fan Qualification Load" category="Fan Control" storageaddress="0x92C4" storagetype="float" endian="big" sizex="1" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="0.1" />
@@ -1071,59 +1071,59 @@
       <scaling units="mph" expression="x*0.621371192237334+(0)" to_byte="(x-(0))/0.621371192237334" format="0.0000" fineincrement="0.01" coarseincrement="1" />
       <description>Speed drop below the high speed threshold needed to turn that qualification off.</description>
     </table>
-    <table type="1D" name="Fan Sensor Switch A On" category="Fan Control" storageaddress="0x9294" storagetype="uint16" endian="big" sizex="1" userlevel="1">
-      <scaling units="V" expression="x*0.0048828125+(0)" to_byte="(x-(0))/0.0048828125" format="0.000" fineincrement="0.005" coarseincrement="0.05" />
-      <description>Sensor voltage at or below which switch A turns on. The input is the fan sensor 0-5 V reading reduced to its upper bits. Fan Duty - Switch A is used while this switch is on.</description>
+    <table type="1D" name="Fan Coolant Switch A On" category="Fan Control" storageaddress="0x9294" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature at or below which switch A turns on. The coolant thermistor voltage converts as raw counts times 0.625 minus 40, shown in Fahrenheit. Fan Duty - Coolant Switch A is used while this switch is on.</description>
     </table>
-    <table type="1D" name="Fan Sensor Switch A Off" category="Fan Control" storageaddress="0x9296" storagetype="uint16" endian="big" sizex="1" userlevel="1">
-      <scaling units="V" expression="x*0.0048828125+(0)" to_byte="(x-(0))/0.0048828125" format="0.000" fineincrement="0.005" coarseincrement="0.05" />
-      <description>Sensor voltage above which switch A turns off.</description>
+    <table type="1D" name="Fan Coolant Switch A Off" category="Fan Control" storageaddress="0x9296" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature above which switch A turns off.</description>
     </table>
-    <table type="1D" name="Fan Sensor Switch B On" category="Fan Control" storageaddress="0x9298" storagetype="uint16" endian="big" sizex="1" userlevel="1">
-      <scaling units="V" expression="x*0.0048828125+(0)" to_byte="(x-(0))/0.0048828125" format="0.000" fineincrement="0.005" coarseincrement="0.05" />
-      <description>Sensor voltage at or below which switch B turns on. Fan Duty - Switch B is used while this switch is on.</description>
+    <table type="1D" name="Fan Coolant Switch B On" category="Fan Control" storageaddress="0x9298" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature at or below which switch B turns on. Fan Duty - Coolant Switch B is used while this switch is on.</description>
     </table>
-    <table type="1D" name="Fan Sensor Switch B Off" category="Fan Control" storageaddress="0x929A" storagetype="uint16" endian="big" sizex="1" userlevel="1">
-      <scaling units="V" expression="x*0.0048828125+(0)" to_byte="(x-(0))/0.0048828125" format="0.000" fineincrement="0.005" coarseincrement="0.05" />
-      <description>Sensor voltage above which switch B turns off.</description>
+    <table type="1D" name="Fan Coolant Switch B Off" category="Fan Control" storageaddress="0x929A" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature above which switch B turns off.</description>
     </table>
-    <table type="1D" name="Fan Sensor Switch C On" category="Fan Control" storageaddress="0x929C" storagetype="uint16" endian="big" sizex="1" userlevel="1">
-      <scaling units="V" expression="x*0.0048828125+(0)" to_byte="(x-(0))/0.0048828125" format="0.000" fineincrement="0.005" coarseincrement="0.05" />
-      <description>Sensor voltage at or below which switch C turns on. Fan Duty - Switch C is used while this switch is on.</description>
+    <table type="1D" name="Fan Coolant Switch C On" category="Fan Control" storageaddress="0x929C" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature at or below which switch C turns on. Fan Duty - Coolant Switch C is used while this switch is on.</description>
     </table>
-    <table type="1D" name="Fan Sensor Switch C Off" category="Fan Control" storageaddress="0x929E" storagetype="uint16" endian="big" sizex="1" userlevel="1">
-      <scaling units="V" expression="x*0.0048828125+(0)" to_byte="(x-(0))/0.0048828125" format="0.000" fineincrement="0.005" coarseincrement="0.05" />
-      <description>Sensor voltage above which switch C turns off.</description>
+    <table type="1D" name="Fan Coolant Switch C Off" category="Fan Control" storageaddress="0x929E" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature above which switch C turns off.</description>
     </table>
-    <table type="2D" name="Fan Duty - Switch A" category="Fan Control" storageaddress="0xBCF8" storagetype="float" endian="big" sizex="4" userlevel="1">
+    <table type="2D" name="Fan Duty - Coolant Switch A" category="Fan Control" storageaddress="0xBCF8" storagetype="float" endian="big" sizex="4" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
-      <table type="Static X Axis" name="Sensor Voltage (V)" sizex="4">
-        <data>0.3613</data>
-        <data>0.4003</data>
-        <data>0.4687</data>
-        <data>0.4931</data>
+      <table type="Static X Axis" name="Engine Coolant Temperature (degF)" sizex="4">
+        <data>-19.19</data>
+        <data>-16.94</data>
+        <data>-13.00</data>
+        <data>-11.60</data>
       </table>
-      <description>Requested fan duty versus the fan sensor voltage while switch A is on.</description>
+      <description>Requested fan duty versus engine coolant temperature while switch A is on. Outside the axis the nearest edge is used.</description>
     </table>
-    <table type="2D" name="Fan Duty - Switch B" category="Fan Control" storageaddress="0xBD18" storagetype="float" endian="big" sizex="4" userlevel="1">
+    <table type="2D" name="Fan Duty - Coolant Switch B" category="Fan Control" storageaddress="0xBD18" storagetype="float" endian="big" sizex="4" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
-      <table type="Static X Axis" name="Sensor Voltage (V)" sizex="4">
-        <data>0.4053</data>
-        <data>0.4541</data>
-        <data>0.5273</data>
-        <data>0.5615</data>
+      <table type="Static X Axis" name="Engine Coolant Temperature (degF)" sizex="4">
+        <data>-16.65</data>
+        <data>-13.84</data>
+        <data>-9.63</data>
+        <data>-7.66</data>
       </table>
-      <description>Requested fan duty versus the fan sensor voltage while switch B is on.</description>
+      <description>Requested fan duty versus engine coolant temperature while switch B is on. Outside the axis the nearest edge is used.</description>
     </table>
-    <table type="2D" name="Fan Duty - Switch C" category="Fan Control" storageaddress="0xBD38" storagetype="float" endian="big" sizex="4" userlevel="1">
+    <table type="2D" name="Fan Duty - Coolant Switch C" category="Fan Control" storageaddress="0xBD38" storagetype="float" endian="big" sizex="4" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
-      <table type="Static X Axis" name="Sensor Voltage (V)" sizex="4">
-        <data>0.4248</data>
-        <data>0.446</data>
-        <data>0.4687</data>
-        <data>0.4931</data>
+      <table type="Static X Axis" name="Engine Coolant Temperature (degF)" sizex="4">
+        <data>-15.53</data>
+        <data>-14.31</data>
+        <data>-13.00</data>
+        <data>-11.60</data>
       </table>
-      <description>Requested fan duty versus the fan sensor voltage while switch C is on.</description>
+      <description>Requested fan duty versus engine coolant temperature while switch C is on. Outside the axis the nearest edge is used.</description>
     </table>
     <table type="3D" name="Closed Loop AFR Target" category="Fueling" storageaddress="0x27750" storagetype="float" endian="big" sizex="10" userlevel="1" sizey="31">
       <scaling units="lambda" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />

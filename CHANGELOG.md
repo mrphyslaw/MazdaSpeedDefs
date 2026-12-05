@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Named the fan duty input as the engine coolant thermistor and the 65 C and 120 C gates as intake-air temperature. The 0-5 V reading is that coolant sensor, not refrigerant pressure.
 - Added the fan qualification load and vehicle-speed gates, the three sensor-voltage duty curves, and their on/off switches for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Load is absolute load. Speed is stored in km/h and shown in mph. Sensor voltage is the 0-5 V fan input.
 - Added the low and high fan coolant qualifications for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Each has a Celsius threshold shown in Fahrenheit, a Fahrenheit hysteresis, and a hold that counts down every 400 ms.
 - Added the four stock after-start idle RPM decay steps for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Each step is removed every 100 ms after the matching increase is captured, shown in RPM per second, and held at zero.
