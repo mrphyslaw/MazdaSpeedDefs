@@ -3509,7 +3509,7 @@
         <data>122</data>
         <data>140</data>
       </table>
-      <description>Initial after-start idle RPM increase while the in-gear idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the in-gear slow increase and then reduced by the larger decay step. An alternate fast curve replaces it only when that bank is enabled. Decay time is not set by this table.</description>
+      <description>Initial after-start idle RPM increase while the in-gear idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the in-gear slow increase and then reduced by the larger decay step. An alternate fast curve replaces it only when that bank is enabled. Its decay step is applied every 100 ms.</description>
     </table>
     <table type="2D" name="After-Start Idle RPM Increase - In Gear Slow" category="Idle" storageaddress="0x9F60" storagetype="float" endian="big" sizex="7" userlevel="1">
       <scaling units="RPM" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -3522,7 +3522,7 @@
         <data>122</data>
         <data>140</data>
       </table>
-      <description>Initial after-start idle RPM increase while the in-gear idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the in-gear fast increase and then reduced by the smaller decay step. Decay time is not set by this table.</description>
+      <description>Initial after-start idle RPM increase while the in-gear idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the in-gear fast increase and then reduced by the smaller decay step. Its decay step is applied every 100 ms.</description>
     </table>
     <table type="2D" name="After-Start Idle RPM Increase - Neutral Fast" category="Idle" storageaddress="0x9F44" storagetype="float" endian="big" sizex="7" userlevel="1">
       <scaling units="RPM" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -3535,7 +3535,7 @@
         <data>122</data>
         <data>140</data>
       </table>
-      <description>Initial after-start idle RPM increase while the neutral idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the neutral slow increase and then reduced by the larger decay step. An alternate fast curve replaces it only when that bank is enabled. Decay time is not set by this table.</description>
+      <description>Initial after-start idle RPM increase while the neutral idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the neutral slow increase and then reduced by the larger decay step. An alternate fast curve replaces it only when that bank is enabled. Its decay step is applied every 100 ms.</description>
     </table>
     <table type="2D" name="After-Start Idle RPM Increase - Neutral Slow" category="Idle" storageaddress="0x9F7C" storagetype="float" endian="big" sizex="7" userlevel="1">
       <scaling units="RPM" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -3548,7 +3548,23 @@
         <data>122</data>
         <data>140</data>
       </table>
-      <description>Initial after-start idle RPM increase while the neutral idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the neutral fast increase and then reduced by the smaller decay step. Decay time is not set by this table.</description>
+      <description>Initial after-start idle RPM increase while the neutral idle target is selected. Coolant breakpoints are 0 to 60 C in 10 C steps, shown in Fahrenheit. Captured with the neutral fast increase and then reduced by the smaller decay step. Its decay step is applied every 100 ms.</description>
+    </table>
+    <table type="1D" name="After-Start Idle RPM Decay - In Gear Fast" category="Idle" storageaddress="0x95FC" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="RPM/s" expression="x*10+(0)" to_byte="(x-(0))/10" format="0.0000" fineincrement="0.1" coarseincrement="10" />
+      <description>RPM removed from the in-gear fast after-start increase every 100 ms after that increase is captured. The result is held at zero.</description>
+    </table>
+    <table type="1D" name="After-Start Idle RPM Decay - In Gear Slow" category="Idle" storageaddress="0x9604" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="RPM/s" expression="x*10+(0)" to_byte="(x-(0))/10" format="0.0000" fineincrement="0.1" coarseincrement="10" />
+      <description>RPM removed from the in-gear slow after-start increase every 100 ms after that increase is captured. The result is held at zero.</description>
+    </table>
+    <table type="1D" name="After-Start Idle RPM Decay - Neutral Fast" category="Idle" storageaddress="0x9600" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="RPM/s" expression="x*10+(0)" to_byte="(x-(0))/10" format="0.0000" fineincrement="0.1" coarseincrement="10" />
+      <description>RPM removed from the neutral fast after-start increase every 100 ms after that increase is captured. The result is held at zero.</description>
+    </table>
+    <table type="1D" name="After-Start Idle RPM Decay - Neutral Slow" category="Idle" storageaddress="0x9608" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="RPM/s" expression="x*10+(0)" to_byte="(x-(0))/10" format="0.0000" fineincrement="0.1" coarseincrement="10" />
+      <description>RPM removed from the neutral slow after-start increase every 100 ms after that increase is captured. The result is held at zero.</description>
     </table>
     <table type="2D" name="Idle Transition Spark Retard - Base" category="Idle" storageaddress="0xaec4" storagetype="float" endian="big" sizex="10" userlevel="1">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />

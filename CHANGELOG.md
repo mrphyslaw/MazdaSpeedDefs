@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- Added the four stock after-start idle RPM increases for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Each curve is the initial adder for one driveline state and one decay step. Coolant breakpoints are 0 to 60 C. Decay intervals are not converted to seconds.
+- Added the four stock after-start idle RPM decay steps for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Each step is removed every 100 ms after the matching increase is captured, shown in RPM per second, and held at zero.
+- Added the four stock after-start idle RPM increases for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Each curve is the initial adder for one driveline state and one decay step. Coolant breakpoints are 0 to 60 C. The matching decay step is applied every 100 ms.
 - Added L3ECEA000 Gen2 support with verified stock-layout maps, diagnostic reporting controls and automatic checksum correction on save.
 - Added coolant-based in-gear and neutral idle RPM targets for L37JEF000 and clarified which requested-load limit its original configuration uses.
 - Added CX-7 L37JEF000 support with verified stock-layout maps, diagnostic controls and automatic checksum correction on save.
