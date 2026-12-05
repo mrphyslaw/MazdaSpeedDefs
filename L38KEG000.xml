@@ -1125,6 +1125,18 @@
       </table>
       <description>Requested fan duty versus engine coolant temperature while switch C is on. Outside the axis the nearest edge is used.</description>
     </table>
+    <table type="1D" name="Fan Duty Ceiling - A/C Idle" category="Fan Control" storageaddress="0x9310" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
+      <description>Maximum fan duty while the switch required for the A/C-on idle RPM tables is on and the hold that also enables those tables is on. The ECU keeps the lower of this value and the coolant-switch duty curve.</description>
+    </table>
+    <table type="1D" name="Fan Duty Ceiling - Selector Clear" category="Fan Control" storageaddress="0x9314" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
+      <description>Maximum fan duty while that hold is on, the A/C-on idle switch is off, and the next selector byte is clear. This ROM never writes that byte. The ECU keeps the lower of this value and the coolant-switch duty curve.</description>
+    </table>
+    <table type="1D" name="Fan Duty Ceiling - Selector Set" category="Fan Control" storageaddress="0x9318" storagetype="float" endian="big" sizex="1" userlevel="1">
+      <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
+      <description>Maximum fan duty while that hold is on, the A/C-on idle switch is off, the previous selector byte is set, and this selector byte is clear. This ROM never writes either byte. The ECU keeps the lower of this value and the coolant-switch duty curve.</description>
+    </table>
     <table type="3D" name="Closed Loop AFR Target" category="Fueling" storageaddress="0x27838" storagetype="float" endian="big" sizex="10" userlevel="1" sizey="31">
       <scaling units="lambda" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
       <table type="Static X Axis" name="Engine Speed (RPM)" sizex="10">
