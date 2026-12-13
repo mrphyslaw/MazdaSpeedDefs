@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added the three coolant-switch fan duty curves and their on/off thresholds for L33XEH000, L35HEH000, L37JEF000, L39SED000, L39SEE000, and L39SEF000. Each curve is a four-point percent duty table indexed by engine coolant temperature. The switch turns on at or below its on threshold and off above its off threshold.
 - Added the 70, 60, and 40 fan duty ceilings for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000, and L3P4EM000. Each is a percent float. The ECU keeps the lower of the ceiling and the coolant-switch duty curve. The 70 ceiling is used while the A/C-on idle switch and its enabling hold are on. The 60 and 40 ceilings follow two selector bytes these ROMs never write.
 - Named the fan duty input as the engine coolant thermistor and the 65 C and 120 C gates as intake-air temperature. The 0-5 V reading is that coolant sensor, not refrigerant pressure.
 - Added the fan qualification load and vehicle-speed gates, the three sensor-voltage duty curves, and their on/off switches for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Load is absolute load. Speed is stored in km/h and shown in mph. Sensor voltage is the 0-5 V fan input.
