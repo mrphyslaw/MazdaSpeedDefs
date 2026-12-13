@@ -1035,6 +1035,60 @@
       </table>
       <description>Adjusts the requested fan output for battery voltage.</description>
     </table>
+    <table type="1D" name="Fan Coolant Switch A On" category="Fan Control" storageaddress="0x9300" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature at or below which switch A turns on. The coolant thermistor voltage converts as raw counts times 0.625 minus 40, shown in Fahrenheit. Fan Duty - Coolant Switch A is used while this switch is on.</description>
+    </table>
+    <table type="1D" name="Fan Coolant Switch A Off" category="Fan Control" storageaddress="0x9302" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature above which switch A turns off.</description>
+    </table>
+    <table type="1D" name="Fan Coolant Switch B On" category="Fan Control" storageaddress="0x9304" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature at or below which switch B turns on. The coolant thermistor voltage converts as raw counts times 0.625 minus 40, shown in Fahrenheit. Fan Duty - Coolant Switch B is used while this switch is on.</description>
+    </table>
+    <table type="1D" name="Fan Coolant Switch B Off" category="Fan Control" storageaddress="0x9306" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature above which switch B turns off.</description>
+    </table>
+    <table type="1D" name="Fan Coolant Switch C On" category="Fan Control" storageaddress="0x9308" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature at or below which switch C turns on. The coolant thermistor voltage converts as raw counts times 0.625 minus 40, shown in Fahrenheit. Fan Duty - Coolant Switch C is used while this switch is on.</description>
+    </table>
+    <table type="1D" name="Fan Coolant Switch C Off" category="Fan Control" storageaddress="0x930a" storagetype="uint16" endian="big" sizex="1" userlevel="1">
+      <scaling units="degF" expression="x*0.28125+(-40)" to_byte="(x-(-40))/0.28125" format="0.00" fineincrement="0.5" coarseincrement="1" />
+      <description>Coolant temperature above which switch C turns off.</description>
+    </table>
+    <table type="2D" name="Fan Duty - Coolant Switch A" category="Fan Control" storageaddress="0xbf30" storagetype="float" endian="big" sizex="4" userlevel="1">
+      <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
+      <table type="Static X Axis" name="Engine Coolant Temperature (degF)" sizex="4">
+        <data>-28.48</data>
+        <data>-22.72</data>
+        <data>-19.19</data>
+        <data>-13.00</data>
+      </table>
+      <description>Requested fan duty versus engine coolant temperature while switch A is on. Outside the axis the nearest edge is used.</description>
+    </table>
+    <table type="2D" name="Fan Duty - Coolant Switch B" category="Fan Control" storageaddress="0xbf50" storagetype="float" endian="big" sizex="4" userlevel="1">
+      <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
+      <table type="Static X Axis" name="Engine Coolant Temperature (degF)" sizex="4">
+        <data>-28.48</data>
+        <data>-22.72</data>
+        <data>-19.19</data>
+        <data>-13.00</data>
+      </table>
+      <description>Requested fan duty versus engine coolant temperature while switch B is on. Outside the axis the nearest edge is used.</description>
+    </table>
+    <table type="2D" name="Fan Duty - Coolant Switch C" category="Fan Control" storageaddress="0xbf70" storagetype="float" endian="big" sizex="4" userlevel="1">
+      <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
+      <table type="Static X Axis" name="Engine Coolant Temperature (degF)" sizex="4">
+        <data>-28.48</data>
+        <data>-22.72</data>
+        <data>-19.19</data>
+        <data>-13.00</data>
+      </table>
+      <description>Requested fan duty versus engine coolant temperature while switch C is on. Outside the axis the nearest edge is used.</description>
+    </table>
     <table type="3D" name="Closed Loop AFR Target" category="Fueling" storageaddress="0x27d64" storagetype="float" endian="big" sizex="10" userlevel="1" sizey="31">
       <scaling units="lambda" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
       <table type="Static X Axis" name="Engine Speed (RPM)" sizex="10">
