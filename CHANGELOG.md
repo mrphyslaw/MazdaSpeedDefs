@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.26 - 2026-12-23
+
+- Combined 13 pairs of duplicate maps across five layouts. Each pair now has one table. Its description names both former entries and explains that one edit changes both. Storage, numeric axes, scaling and checksum behavior are unchanged.
+- The two Gen 1 Mazdaspeed3 layouts and the CX-7 each have three shared threshold tables. The two Gen 2 Mazdaspeed3 layouts each have two shared enrichment tables. The Mazdaspeed6 files are unchanged.
+
 ## 0.25 - 2026-12-23
 
 - Identified linked pedal and load thresholds in L33XEH000 and L35HEH000, and linked enrichment multipliers in L3CGEE000 and L3ECEA000. Each description names the other table that reads and writes the same bytes. Addresses, axes and scaling are unchanged.

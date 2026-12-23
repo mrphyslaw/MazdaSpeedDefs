@@ -6,7 +6,7 @@ Use the supplied launcher with the ordinary RomRaider installation. Update the d
 
 ## Verification
 
-The definition contains 295 verified tuning entries and 155 diagnostic reporting controls. Addresses, native lookup dimensions, axes, units, bank selection and relevant time bases were checked against the matching image. RomRaider load, cells, axis labels, numeric edits, reporting presets, save and restore were checked. A no-edit save is byte-identical. Hardware operation and flashing have not been validated.
+The definition contains 293 distinct tuning entries and 155 diagnostic reporting controls. Addresses, native lookup dimensions, axes, units, bank selection and relevant time bases were checked against the matching image. RomRaider load, cells, axis labels, numeric edits, reporting presets, save and restore were checked. A no-edit save is byte-identical. Hardware operation and flashing have not been validated.
 
 The existing 295-entry reference scope was reviewed in full: 284 entries have native coverage, with shared tables consolidated and additional native banks retained. The other 11 reference entries are not exposed. An exclusion means support is not established; it does not prove the ECU has no comparable function.
 

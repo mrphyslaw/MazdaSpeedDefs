@@ -6,7 +6,7 @@ Use the supplied launcher with RomRaider. Update the definition and checksum mod
 
 ## Map coverage
 
-The definition includes the existing Gen2 scope of 295 tuning entries and 156 diagnostic reporting controls. Native code references, lookup arguments, table dimensions and axes were checked against the matching image. The tuning categories, units and help follow the existing definitions.
+The definition includes 293 distinct tuning entries and 156 diagnostic reporting controls. Native code references, lookup arguments, table dimensions and axes were checked against the matching image. The tuning categories, units and help follow the existing definitions.
 
 The primary wideband and rear O2 fuel-feedback curves are listed separately under Fueling. Injection characterization, fuel pressure, load, wastegate, throttle, ignition, VVT, idle and protection controls retain their existing category names.
 
