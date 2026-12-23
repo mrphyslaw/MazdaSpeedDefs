@@ -16,6 +16,17 @@ Definition filenames identify the ECU software they support. ROM files are not i
 
 The launcher uses Java from the RomRaider folder, `JAVA_HOME`, or `PATH`. It prints a message if RomRaider, Java, or a checksum module is missing.
 
+## Shared tables
+
+Each confirmed pair has one editable table. For example, on L33XEH000, the former APP thresholds 2 and 4 both used the same 14 values starting at `0xA718`. Look for **Closed Loop Open Loop APP Thresholds 2 and 4**. The description lists both old names. Changing a value changes it for both names, and one undo restores it.
+
+| Layout | Combined tables |
+| --- | --- |
+| L33XEH000, L35HEH000, L37JEF000 | APP thresholds 2 and 4, APP thresholds 3 and 5, load limit 2 and open-loop load threshold 3 |
+| L3CGEE000, L3ECEA000 | Cold-start/warmup and supplemental enrichment, alternate load multiplier 1 and load multiplier 2 |
+
+The names describe shared storage. Which operating conditions use each value depends on the ECU logic. Independent tables and individual switch bits remain separate.
+
 ## Checksum support
 
 Use the supplied launcher so RomRaider can load the included checksum modules. They validate supported ROMs when opened and automatically correct checksums when edited ROMs are saved. No separate checksum repair step is needed. Edits outside a checksum's coverage leave its correction word unchanged. See the [support notes](support) for details.
