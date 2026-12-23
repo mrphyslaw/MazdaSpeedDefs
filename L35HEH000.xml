@@ -66,7 +66,7 @@
         <data>6500</data>
         <data>7000</data>
       </table>
-      <description>Load threshold by engine speed used by closed-loop transition logic.</description>
+      <description>Shares ROM storage with Closed Loop Open Loop Load Threshold 3. Editing either table changes both. Load threshold by engine speed used by closed-loop transition logic.</description>
     </table>
     <table type="2D" name="Closed Loop Load Limit 3" category="Absolute Limits" storageaddress="0xd3a8" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -126,7 +126,7 @@
         <data>6500</data>
         <data>7000</data>
       </table>
-      <description>Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
+      <description>Shares ROM storage with Closed Loop Open Loop APP Threshold 4. Editing either table changes both. Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 3" category="Absolute Limits" storageaddress="0xa590" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -146,7 +146,7 @@
         <data>6500</data>
         <data>7000</data>
       </table>
-      <description>Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
+      <description>Shares ROM storage with Closed Loop Open Loop APP Threshold 5. Editing either table changes both. Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 4" category="Absolute Limits" storageaddress="0xa718" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -166,7 +166,7 @@
         <data>6500</data>
         <data>7000</data>
       </table>
-      <description>Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
+      <description>Shares ROM storage with Closed Loop Open Loop APP Threshold 2. Editing either table changes both. Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 5" category="Absolute Limits" storageaddress="0xa590" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -186,7 +186,7 @@
         <data>6500</data>
         <data>7000</data>
       </table>
-      <description>Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
+      <description>Shares ROM storage with Closed Loop Open Loop APP Threshold 3. Editing either table changes both. Accelerator-pedal position threshold by RPM that triggers transition to open-loop fueling.</description>
     </table>
     <table type="1D" name="Closed Loop Open Loop Transition Timer 1" category="Absolute Limits" storageaddress="0x897e" storagetype="uint8" endian="big" sizex="1" userlevel="1">
       <scaling units="s" expression="x*0.1+(0)" to_byte="(x-(0))/0.1" format="0.0000" fineincrement="0.1" coarseincrement="0.5" />
@@ -3290,7 +3290,7 @@
         <data>6500</data>
         <data>7000</data>
       </table>
-      <description>Load threshold by RPM that triggers transition to open-loop fueling.</description>
+      <description>Shares ROM storage with Closed Loop Load Limit 2. Editing either table changes both. Load threshold by RPM that triggers transition to open-loop fueling.</description>
     </table>
     <table type="2D" name="Closed Loop Open Loop Load Threshold 4" category="Fueling / Transition" storageaddress="0xe694" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />

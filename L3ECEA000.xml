@@ -1269,7 +1269,7 @@
         <data>140</data>
         <data>176</data>
       </table>
-      <description>Scales supplemental enrichment while the factory cold-start/warmup multiplier mode is active. A value of 1 leaves it unchanged. Outside that mode the multiplier is 1.</description>
+      <description>Shares ROM storage with Enrichment Multiplier - Supplemental. Editing either table changes both. Scales supplemental enrichment while the factory cold-start/warmup multiplier mode is active. A value of 1 leaves it unchanged. Outside that mode the multiplier is 1.</description>
     </table>
     <table type="2D" name="Enrichment Multiplier - Supplemental" category="Fueling" storageaddress="0xd1970" storagetype="float" endian="big" sizex="7" userlevel="1">
       <scaling units="multiplier" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -1282,7 +1282,7 @@
         <data>140</data>
         <data>176</data>
       </table>
-      <description>Scales supplemental enrichment in its conditional mode. Values above 1 increase the request before other offsets and limits. Uses nearest edge outside axes.</description>
+      <description>Shares ROM storage with Enrichment Multiplier - Cold Start and Warmup. Editing either table changes both. Scales supplemental enrichment in its conditional mode. Values above 1 increase the request before other offsets and limits. Uses nearest edge outside axes.</description>
     </table>
     <table type="1D" name="Fuel Correction Ramp - Maximum RPM" category="Fueling" storageaddress="0xd20b0" storagetype="float" endian="big" sizex="1" userlevel="1">
       <scaling units="RPM" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -1916,7 +1916,7 @@
         <data>1.9375</data>
         <data>2</data>
       </table>
-      <description>Scales base supplemental enrichment with load in this factory-selected mode. A value of 1 leaves it unchanged. The two mode banks share the same load axis.</description>
+      <description>Shares ROM storage with Supplemental Fuel Enrichment - Load Multiplier 2. Editing either table changes both. Scales base supplemental enrichment with load in this factory-selected mode. A value of 1 leaves it unchanged. The two mode banks share the same load axis.</description>
     </table>
     <table type="2D" name="Supplemental Fuel Enrichment - Load Multiplier 2" category="Fueling" storageaddress="0xd11a8" storagetype="float" endian="big" sizex="29" userlevel="1">
       <scaling units="multiplier" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
@@ -1951,7 +1951,7 @@
         <data>1.9375</data>
         <data>2</data>
       </table>
-      <description>Scales base supplemental enrichment with load when multiplier mode 2 is selected.</description>
+      <description>Shares ROM storage with Supplemental Fuel Enrichment - Load Multiplier 1 - Alternate Mode. Editing either table changes both. Scales base supplemental enrichment with load when multiplier mode 2 is selected.</description>
     </table>
     <table type="2D" name="Timed Fuel Correction - Amount" category="Fueling" storageaddress="0xd1d84" storagetype="float" endian="big" sizex="8" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
