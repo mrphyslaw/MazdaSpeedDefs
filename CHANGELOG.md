@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Added verified engine displacement controls to all supported stock layouts.
+- Added RPM-indexed accumulated wastegate-correction reset threshold and hysteresis controls to all supported stock layouts.
+- Added the verified High BAT/ECT retard RPM multiplier on L3M6EG000 and L3M7EF000.
+- Added alternate and priority accelerator-pedal maps on the two Gen2 layouts.
+- Added a private evidence queue for the remaining 48 reference titles.
+
 ## 0.27 - 2026-12-26
 
 - Added the companion closed-loop lambda target on all eleven earlier definitions. Both fuel targets now appear together under Fueling.
