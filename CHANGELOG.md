@@ -2,8 +2,16 @@
 
 ## Unreleased
 
+- Added the companion closed-loop lambda target on all eleven earlier definitions. Both fuel targets now appear together under Fueling.
+- Added six long-term fuel trim airflow hysteresis settings, the load threshold and its hysteresis under Fueling on every definition. Clarified when each airflow range changes.
+- Fixed Closed Loop Load Limit 2 and Closed Loop Open Loop APP Thresholds 2 and 3 on L33XEH000, L35HEH000 and L37JEF000. Earlier definitions pointed at the other bank. Review existing edits to these controls before reusing a calibration.
+- Consolidated duplicate supplemental enrichment entries on the second-generation Mazdaspeed3. Each coolant or load multiplier now has one editor.
+- Added hot-start enrichment amounts and decrements on every definition, including both banks on the second-generation Mazdaspeed3. These tables replace the corresponding curves at 203 degF coolant and above.
+- Added ignition coil dwell by RPM and battery voltage, per-cylinder ignition timing offsets and their factory enable switch under Ignition on every definition.
+- Added after-start idle increases and decay rates to the Mazdaspeed3 and CX-7 definitions. Decay is displayed in RPM per second.
+- Corrected the Mazda6 fan duty settings from ceilings to minimums. Added the corresponding fan minimums on the earlier Mazdaspeed3 and CX-7, plus the two A/C fan request grids on the second-generation Mazdaspeed3.
 - Added the three coolant-switch fan duty curves and their on/off thresholds for L33XEH000, L35HEH000, L37JEF000, L39SED000, L39SEE000, and L39SEF000. Each curve is a four-point percent duty table indexed by engine coolant temperature. The switch turns on at or below its on threshold and off above its off threshold.
-- Added the 70, 60, and 40 fan duty ceilings for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000, and L3P4EM000. Each is a percent float. The ECU keeps the lower of the ceiling and the coolant-switch duty curve. The 70 ceiling is used while the A/C-on idle switch and its enabling hold are on. The 60 and 40 ceilings follow two selector bytes these ROMs never write.
+- Added the 70, 60, and 40 fan duty minimums for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000, and L3P4EM000. Each is a percent float. The ECU keeps the higher of the minimum and the coolant-switch duty curve before voltage correction. The 70 minimum is used while the A/C-on idle switch and its enabling hold are on. The 60 and 40 minimums follow two selector bytes these ROMs never write.
 - Named the fan duty input as the engine coolant thermistor and the 65 C and 120 C gates as intake-air temperature. The 0-5 V reading is that coolant sensor, not refrigerant pressure.
 - Added the fan qualification load and vehicle-speed gates, the three sensor-voltage duty curves, and their on/off switches for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Load is absolute load. Speed is stored in km/h and shown in mph. Sensor voltage is the 0-5 V fan input.
 - Added the low and high fan coolant qualifications for L38KEG000, L38KEH000, L3M6EG000, L3M7EF000 and L3P4EM000. Each has a Celsius threshold shown in Fahrenheit, a Fahrenheit hysteresis, and a hold that counts down every 400 ms.
