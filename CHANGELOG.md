@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.27 - 2026-12-26
+
+- Added the companion closed-loop lambda target on all eleven earlier definitions. Both fuel targets now appear together under Fueling.
+- Added six long-term fuel trim airflow hysteresis settings, the load threshold and its hysteresis under Fueling on every definition. Clarified when each airflow range changes.
+- Fixed Closed Loop Load Limit 2 and Closed Loop Open Loop APP Thresholds 2 and 3 on L33XEH000, L35HEH000 and L37JEF000. The two threshold banks were combined in 0.26. Earlier edits affected APP thresholds 4 and 5 and open-loop load threshold 3. Review existing edits to these controls before reusing a calibration.
+- Clarified the two shared supplemental enrichment entries on the second-generation Mazdaspeed3. Both keep their combined names.
+- Added hot-start enrichment amounts and decrements on every definition, including both banks on the second-generation Mazdaspeed3. These tables replace the corresponding curves at 203 degF coolant and above.
+- Added ignition coil dwell by RPM and battery voltage, per-cylinder ignition timing offsets and their factory enable switch under Ignition on every definition.
+- Added after-start idle increases and decay rates to the Mazdaspeed3 and CX-7 definitions. Decay is displayed in RPM per second.
+- Corrected the Mazda6 fan duty settings from ceilings to minimums. Added the corresponding fan minimums on the earlier Mazdaspeed3 and CX-7, plus the two A/C fan request grids on the second-generation Mazdaspeed3.
+- Added the three coolant-switch fan duty curves and their on/off thresholds for L33XEH000, L35HEH000, L37JEF000, L39SED000, L39SEE000, and L39SEF000. Each curve is a four-point percent duty table indexed by engine coolant temperature. The switch turns on at or below its on threshold and off above its off threshold.
+
 ## 0.26 - 2026-12-23
 
 - Combined 13 pairs of duplicate maps across five layouts. Each pair now has one table. Its description names both former entries and explains that one edit changes both. Storage, numeric axes, scaling and checksum behavior are unchanged.

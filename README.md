@@ -16,16 +16,19 @@ Definition filenames identify the ECU software they support. ROM files are not i
 
 The launcher uses Java from the RomRaider folder, `JAVA_HOME`, or `PATH`. It prints a message if RomRaider, Java, or a checksum module is missing.
 
-## Shared tables
+## Reviewing edits from older definitions
 
-Each confirmed pair has one editable table. For example, on L33XEH000, the former APP thresholds 2 and 4 both used the same 14 values starting at `0xA718`. Look for **Closed Loop Open Loop APP Thresholds 2 and 4**. The description lists both old names. Changing a value changes it for both names, and one undo restores it.
+On L33XEH000, L35HEH000 and L37JEF000, the ECU selects between two sets of fuel transition thresholds. Earlier definitions used the same addresses for both sets. The separate controls are back with corrected addresses.
 
-| Layout | Combined tables |
-| --- | --- |
-| L33XEH000, L35HEH000, L37JEF000 | APP thresholds 2 and 4, APP thresholds 3 and 5, load limit 2 and open-loop load threshold 3 |
-| L3CGEE000, L3ECEA000 | Cold-start/warmup and supplemental enrichment, alternate load multiplier 1 and load multiplier 2 |
+| Earlier combined control | First set | Second set |
+| --- | --- | --- |
+| APP thresholds 2 and 4 | APP threshold 2 | APP threshold 4 |
+| APP thresholds 3 and 5 | APP threshold 3 | APP threshold 5 |
+| Load limit 2 and open-loop load threshold 3 | Closed Loop Load Limit 2 | Open Loop Load Threshold 3 |
 
-The names describe shared storage. Which operating conditions use each value depends on the ECU logic. Independent tables and individual switch bits remain separate.
+Earlier edits went to the second set. Updating the definition leaves the ROM unchanged. Compare both sets against your original backup before reusing an edited ROM.
+
+On L3CGEE000 and L3ECEA000, the two shared enrichment tables still have one editor each. Their descriptions include the earlier names.
 
 ## Checksum support
 
