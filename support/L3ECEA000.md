@@ -6,7 +6,7 @@ Use the supplied launcher with RomRaider. Update the definition and checksum mod
 
 ## Map coverage
 
-The definition includes 327 distinct tuning entries and 156 diagnostic reporting controls. The latest verified additions are engine displacement, accumulated wastegate-correction reset threshold and hysteresis, and the native Gen2 pedal-mode maps. These additions retain the factory axes and storage widths. Native code references, lookup arguments, table dimensions and axes were checked against the matching image. The tuning categories, units and help follow the existing definitions.
+The definition includes 336 distinct tuning entries and 156 diagnostic reporting controls. Idle includes four spark curves by coolant temperature and two multipliers by RPM. Load Targeting includes an enrichment multiplier and a transient load reduction weight. Injector Fuel Quantity Scale is under Fueling / Injector Characterization and also affects the injector capacity load limit. These additions retain the factory axes and storage widths. Native code references, lookup arguments, table dimensions and axes were checked against the matching image. The tuning categories, units and help follow the existing definitions.
 
 The primary wideband and rear O2 fuel-feedback curves are listed separately under Fueling. Injection characterization, fuel pressure, load, wastegate, throttle, ignition, VVT, idle and protection controls retain their existing category names.
 

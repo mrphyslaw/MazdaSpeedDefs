@@ -3507,6 +3507,10 @@
       </table>
       <description>Corrects base pulse width for injector nonlinearity. Values above one lengthen the pulse.</description>
     </table>
+    <table type="1D" name="Injector Fuel Quantity Scale" category="Fueling / Injector Characterization" storageaddress="0x37942" storagetype="uint8" endian="big" sizex="1" userlevel="1">
+      <scaling units="Raw counts" expression="x*1+(0)" to_byte="(x-(0))/1" format="0" fineincrement="1" coarseincrement="5" />
+      <description>Higher values increase calculated fuel volume for the same request and lower the injector capacity load limit. Other fuel calculations share this scale. Zero causes division by zero in the capacity calculation.</description>
+    </table>
     <table type="2D" name="Closed Loop Open Loop Load Threshold 1" category="Fueling / Transition" storageaddress="0xa2dc" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
       <table type="Static X Axis" name="RPM" sizex="14">
@@ -5221,6 +5225,41 @@
       </table>
       <description>Requested load for overload mode by RPM and pedal position. Overload takes priority over knock-related mode. Higher values request more load; final load ceilings still apply. Uses nearest edge outside axes.</description>
     </table>
+    <table type="3D" name="APP Requested Load - Enrichment Multiplier" category="Load Targeting" storageaddress="0x3474C" storagetype="float" endian="big" sizex="15" sizey="12" userlevel="1">
+      <scaling units="Multiplier" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.000" fineincrement="0.01" coarseincrement="0.1" />
+      <table type="Static X Axis" name="Engine Speed (RPM)" sizex="15">
+        <data>500</data>
+        <data>1000</data>
+        <data>1500</data>
+        <data>2000</data>
+        <data>2250</data>
+        <data>2500</data>
+        <data>3000</data>
+        <data>3500</data>
+        <data>4000</data>
+        <data>4500</data>
+        <data>5000</data>
+        <data>5500</data>
+        <data>6000</data>
+        <data>6500</data>
+        <data>7000</data>
+      </table>
+      <table type="Static Y Axis" name="Enrichment difference (percentage points)" sizex="12">
+        <data>0</data>
+        <data>5</data>
+        <data>10</data>
+        <data>15</data>
+        <data>20</data>
+        <data>25</data>
+        <data>30</data>
+        <data>35</data>
+        <data>40</data>
+        <data>45</data>
+        <data>50</data>
+        <data>55</data>
+      </table>
+      <description>Scales pedal-requested load when enrichment compensation is active. The vertical axis is the open-loop target minus the closed-loop target, each expressed as 100 divided by lambda. Values below 1 act as 1. Load limits still apply.</description>
+    </table>
     <table type="2D" name="BCS DC Adjustment - Load Target Correction - Incremental" category="Load Targeting" storageaddress="0x30ef8" storagetype="float" endian="big" sizex="11" userlevel="1">
       <scaling units="duty % points" expression="x*2+(0)" to_byte="(x-(0))/2" format="0.0000" fineincrement="0.01" coarseincrement="1" />
       <table type="Static X Axis" name="Actual Load - Target Load (Load)" sizex="11">
@@ -5570,6 +5609,37 @@
         <data>15.858425712277018</data>
       </table>
       <description>Requested-load limit by RPM and barometric pressure. Uses the lowest-pressure row during a barometric fault. Uses nearest edge outside axes.</description>
+    </table>
+    <table type="3D" name="Requested Load Transient Reduction - IAT and Barometer" category="Load Targeting" storageaddress="0x31FEC" storagetype="float" endian="big" sizex="15" sizey="8" userlevel="1">
+      <scaling units="Weight" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.000" fineincrement="0.01" coarseincrement="0.1" />
+      <table type="Static X Axis" name="Intake Air Temperature (degF)" sizex="15">
+        <data>-40</data>
+        <data>-22</data>
+        <data>-4</data>
+        <data>14</data>
+        <data>32</data>
+        <data>50</data>
+        <data>68</data>
+        <data>86</data>
+        <data>104</data>
+        <data>122</data>
+        <data>140</data>
+        <data>158</data>
+        <data>176</data>
+        <data>194</data>
+        <data>212</data>
+      </table>
+      <table type="Static Y Axis" name="Barometric Pressure (psi absolute)" sizex="8">
+        <data>7.822</data>
+        <data>8.971</data>
+        <data>10.12</data>
+        <data>11.27</data>
+        <data>12.41</data>
+        <data>13.56</data>
+        <data>14.71</data>
+        <data>15.86</data>
+      </table>
+      <description>Sets how much of the gear-based transient load reduction to apply. A value of 1 applies the full reduction, 0.5 applies half and 0 removes this reduction.</description>
     </table>
     <table type="3D" name="Requested Load Multiplier Accel/Decel Adjustment 1st - 2nd Gear Normal" category="Load Targeting" storageaddress="0x324dc" storagetype="float" endian="big" sizex="14" userlevel="1" sizey="14">
       <scaling units="Multiplier" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />

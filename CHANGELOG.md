@@ -2,11 +2,14 @@
 
 ## Unreleased
 
+- Added pedal-requested load compensation for enrichment and a transient load reduction weight by intake temperature and barometric pressure on all 13 definitions.
+- Added the shared injector fuel quantity scale in raw counts on all 13 definitions. It also affects the injector capacity load limit.
+- Added four idle spark compensation curves by coolant temperature and two RPM multipliers under Idle on both Gen2 definitions.
+- Added coolant- and vehicle-speed-indexed fuel storage limit multipliers to the L38K definitions.
 - Added verified engine displacement controls to all supported stock layouts.
 - Added RPM-indexed accumulated wastegate-correction reset threshold and hysteresis controls to all supported stock layouts.
 - Added the verified High BAT/ECT retard RPM multiplier on L3M6EG000 and L3M7EF000.
 - Added alternate and priority accelerator-pedal maps on the two Gen2 layouts.
-- Added a private evidence queue for the remaining 48 reference titles.
 
 ## 0.27 - 2026-12-26
 
