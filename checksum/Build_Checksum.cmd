@@ -9,7 +9,7 @@ where jar >nul 2>nul
 if errorlevel 1 goto missing
 if not exist "build" mkdir "build"
 if errorlevel 1 goto failed
-javac --release 11 -g:none -encoding UTF-8 -cp "..\RomRaider.jar" -d "build" "source\ChecksumMAZDAL3EC.java" "source\ChecksumMAZDAL37J.java" "source\ChecksumMAZDAL3CG.java" "source\ChecksumMAZDAL3P4.java" "source\ChecksumMAZDAL38K.java" "source\ChecksumMAZDAL3M6.java" "source\ChecksumMAZDAL3M7.java" "source\ChecksumMAZDAL39S.java" "source\ChecksumMAZDAL39SF.java" "source\ChecksumMAZDAL35H.java" "source\ChecksumMAZDAL33X.java" "source\ChecksumMAZDAL39SD.java"
+javac --release 11 -g:none -encoding UTF-8 -cp "..\RomRaider.jar" -d "build" "source\ChecksumMAZDAL3EC.java" "source\ChecksumMAZDAL37G.java" "source\ChecksumMAZDAL37J.java" "source\ChecksumMAZDAL37L.java" "source\ChecksumMAZDAL3CG.java" "source\ChecksumMAZDAL3P4.java" "source\ChecksumMAZDAL38K.java" "source\ChecksumMAZDAL3M6.java" "source\ChecksumMAZDAL3M7.java" "source\ChecksumMAZDAL39S.java" "source\ChecksumMAZDAL39SF.java" "source\ChecksumMAZDAL35H.java" "source\ChecksumMAZDAL33X.java" "source\ChecksumMAZDAL39SD.java"
 if errorlevel 1 goto failed
 jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL38KChecksum.jar" --no-manifest -C "build" "com/romraider/maps/checksum/ChecksumMAZDAL38K.class" -C "." "LICENSE.txt"
 if errorlevel 1 goto failed
@@ -31,7 +31,11 @@ jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL3CGChecksum.jar" --no
 if errorlevel 1 goto failed
 jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL3M6Checksum.jar" --no-manifest -C "build" "com/romraider/maps/checksum/ChecksumMAZDAL3M6.class" -C "." "LICENSE.txt"
 if errorlevel 1 goto failed
+jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL37GChecksum.jar" --no-manifest -C "build" "com/romraider/maps/checksum/ChecksumMAZDAL37G.class" -C "." "LICENSE.txt"
+if errorlevel 1 goto failed
 jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL37JChecksum.jar" --no-manifest -C "build" "com/romraider/maps/checksum/ChecksumMAZDAL37J.class" -C "." "LICENSE.txt"
+if errorlevel 1 goto failed
+jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL37LChecksum.jar" --no-manifest -C "build" "com/romraider/maps/checksum/ChecksumMAZDAL37L.class" -C "." "LICENSE.txt"
 if errorlevel 1 goto failed
 jar -J-Djava.io.tmpdir="%CD%\build" --create --file "MazdaL3ECChecksum.jar" --no-manifest -C "build" "com/romraider/maps/checksum/ChecksumMAZDAL3EC.class" -C "." "LICENSE.txt"
 if errorlevel 1 goto failed
