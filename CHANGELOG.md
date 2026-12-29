@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added L3M7EH000 for the European Mazda6 MPS with automatic checksum correction on save.
 - Added L37GEC000 and L37LED000 definitions for the CX-7 2.3 DISI Turbo, with automatic checksum correction on save.
 - Added pedal-requested load compensation for enrichment and a transient load reduction weight by intake temperature and barometric pressure on all 13 definitions.
 - Added the shared injector fuel quantity scale in raw counts on all 13 definitions. It also affects the injector capacity load limit.
