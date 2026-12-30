@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Aligned seven nested axis label forms with Latitude Tuner across all 16 definitions. Engine speed, idle speed deviation, mass airflow voltage, air conditioning pressure, and idle-target difference labels now use consistent names and units; lookup values and table scaling are unchanged.
 - Added L3M7EH000 for the European Mazda6 MPS with automatic checksum correction on save.
 - Added L37GEC000 and L37LED000 definitions for the CX-7 2.3 DISI Turbo, with automatic checksum correction on save.
 - Added pedal-requested load compensation for enrichment and a transient load reduction weight by intake temperature and barometric pressure on all 13 definitions.

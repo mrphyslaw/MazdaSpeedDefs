@@ -6,6 +6,8 @@ These definition files are experimental and provided without warranty.
 
 Definition filenames identify the ECU software they support. ROM files are not included.
 
+Nested lookup axes use Latitude Tuner's readable labels. Engine-speed axis labels include rpm where the definition has no separate axis-unit field; parent table names, scaling and lookup values are unchanged.
+
 ## How to use
 
 1. Install [RomRaider](https://github.com/RomRaider/RomRaider/releases).

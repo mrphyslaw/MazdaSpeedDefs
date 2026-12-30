@@ -18,7 +18,7 @@
     <checksum type="MAZDAL3EC" />
     <table type="2D" name="Closed Loop Load Limit 1" category="Absolute Limits" storageaddress="0xce16c" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -38,7 +38,7 @@
     </table>
     <table type="2D" name="Closed Loop Load Limit 2" category="Absolute Limits" storageaddress="0xce1dc" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -58,7 +58,7 @@
     </table>
     <table type="2D" name="Closed Loop Load Limit 3" category="Absolute Limits" storageaddress="0xce1a4" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -78,7 +78,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 1" category="Absolute Limits" storageaddress="0xce054" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM (RPM)" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -98,7 +98,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 2" category="Absolute Limits" storageaddress="0xce0fc" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM (RPM)" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -118,7 +118,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 3" category="Absolute Limits" storageaddress="0xcdf3c" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM (RPM)" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -138,7 +138,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 4" category="Absolute Limits" storageaddress="0xce134" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM (RPM)" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -158,7 +158,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop APP Threshold 5" category="Absolute Limits" storageaddress="0xcdf74" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM (RPM)" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -210,7 +210,7 @@
     </table>
     <table type="2D" name="MAF Fault Requested Load Limit" category="Absolute Limits" storageaddress="0xef1d4" storagetype="float" endian="big" sizex="15" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -240,7 +240,7 @@
     <table type="2D" name="Min Desired Lambda/AFR" category="Absolute Limits" storageaddress="0xd44f0" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="lambda" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
       <description>Minimum permitted lambda request by engine speed. Lower values allow a richer request. Applies after the normal request and its three correction terms are combined; other fueling corrections and operating modes remain separate.</description>
-      <table type="Static X Axis" name="Engine RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -283,7 +283,7 @@
     </table>
     <table type="2D" name="Operating Load Limit 1" category="Absolute Limits" storageaddress="0xc050c" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -303,7 +303,7 @@
     </table>
     <table type="2D" name="Operating Load Limit 2" category="Absolute Limits" storageaddress="0xc0544" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -323,7 +323,7 @@
     </table>
     <table type="3D" name="Overboost Protection Fuel Cut" category="Absolute Limits" storageaddress="0xcdad4" storagetype="float" endian="big" sizex="14" userlevel="1" sizey="8">
       <scaling units="psi absolute" expression="x*0.14503773773020923+(0)" to_byte="(x-(0))/0.14503773773020923" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Engine RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -353,7 +353,7 @@
     </table>
     <table type="3D" name="Overload Protection Fuel Cut" category="Absolute Limits" storageaddress="0xcdc94" storagetype="float" endian="big" sizex="14" userlevel="1" sizey="8">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Engine RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -857,7 +857,7 @@
     </table>
     <table type="3D" name="BCS DC Base" category="Boost Control" storageaddress="0xe847c" storagetype="float" endian="big" sizex="15" userlevel="1" sizey="17">
       <scaling units="duty %" expression="x*2+(0)" to_byte="(x-(0))/2" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -903,7 +903,7 @@
     </table>
     <table type="3D" name="Boost Limit Barometer Adjustment" category="Boost Control / Overboost Limit" storageaddress="0xe82bc" storagetype="float" endian="big" sizex="14" userlevel="1" sizey="8">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -933,7 +933,7 @@
     </table>
     <table type="2D" name="Overboost Pressure Limit - Base" category="Boost Control / Overboost Limit" storageaddress="0xe808c" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="psi absolute" expression="x*0.14503773773020923+(0)" to_byte="(x-(0))/0.14503773773020923" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>1000</data>
         <data>1500</data>
         <data>2000</data>
@@ -957,7 +957,7 @@
     </table>
     <table type="3D" name="MAP Targets (Boost Targeting Mode)" category="Boost Control / Targets" storageaddress="0xe8878" storagetype="float" endian="big" sizex="15" userlevel="1" sizey="17">
       <scaling units="psi absolute" expression="x*0.14503773773020923+(0)" to_byte="(x-(0))/0.14503773773020923" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -1024,7 +1024,7 @@
     </table>
     <table type="3D" name="Fan Duty Minimum - A/C 1" category="Fan Control" storageaddress="0xE6F2C" storagetype="float" endian="big" sizex="4" sizey="10" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
-      <table type="Static X Axis" name="A/C Pressure (ECU units)" sizex="4">
+      <table type="Static X Axis" name="Air conditioning pressure (control module units)" sizex="4">
         <data>1000</data>
         <data>1180</data>
         <data>1960</data>
@@ -1046,7 +1046,7 @@
     </table>
     <table type="3D" name="Fan Duty Minimum - A/C 2" category="Fan Control" storageaddress="0xE7004" storagetype="float" endian="big" sizex="4" sizey="10" userlevel="1">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.00" fineincrement="1" coarseincrement="5" />
-      <table type="Static X Axis" name="A/C Pressure (ECU units)" sizex="4">
+      <table type="Static X Axis" name="Air conditioning pressure (control module units)" sizex="4">
         <data>1000</data>
         <data>1180</data>
         <data>1960</data>
@@ -2574,7 +2574,7 @@
     </table>
     <table type="3D" name="Fuel Pressure Target 4 - After Start" category="Fueling / Fuel Pressure" storageaddress="0xec6f4" storagetype="uint8" endian="big" sizex="15" userlevel="1" sizey="24">
       <scaling units="psi" expression="x*9.914689102651023+(-253.81604102786616)" to_byte="(x-(-253.81604102786616))/9.914689102651023" format="0.0000" fineincrement="9.914689102651023" coarseincrement="99.14689102651023" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>601.599975586</data>
         <data>800.799987793</data>
         <data>1000</data>
@@ -2621,7 +2621,7 @@
     </table>
     <table type="2D" name="Fuel Pressure Target - Deceleration" category="Fueling / Fuel Pressure" storageaddress="0xebf5e" storagetype="uint8" endian="big" sizex="16" userlevel="1">
       <scaling units="psi" expression="x*9.914689102651023+(-253.81604102786616)" to_byte="(x-(-253.81604102786616))/9.914689102651023" format="0.0000" fineincrement="9.914689102651023" coarseincrement="99.14689102651023" />
-      <table type="Static X Axis" name="RPM" sizex="16">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="16">
         <data>601.5625</data>
         <data>800.78125</data>
         <data>1000</data>
@@ -2743,7 +2743,7 @@
     </table>
     <table type="3D" name="Fuel Pump Base Phase - 1 Low Pressure" category="Fueling / High Pressure Pump" storageaddress="0xecedc" storagetype="uint16" endian="big" sizex="15" userlevel="1" sizey="18">
       <scaling units="pump phase counts" expression="x*1+(0)" to_byte="(x-(0))/1" format="0" fineincrement="1" coarseincrement="10" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>601.5625</data>
         <data>800.78125</data>
         <data>1000</data>
@@ -2784,7 +2784,7 @@
     </table>
     <table type="3D" name="Fuel Pump Base Phase - 2 Reference Pressure" category="Fueling / High Pressure Pump" storageaddress="0xeca8c" storagetype="uint16" endian="big" sizex="15" userlevel="1" sizey="18">
       <scaling units="pump phase counts" expression="x*1+(0)" to_byte="(x-(0))/1" format="0" fineincrement="1" coarseincrement="10" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>601.5625</data>
         <data>800.78125</data>
         <data>1000</data>
@@ -2825,7 +2825,7 @@
     </table>
     <table type="3D" name="Fuel Pump Base Phase - 3 High Pressure" category="Fueling / High Pressure Pump" storageaddress="0xeccb4" storagetype="uint16" endian="big" sizex="15" userlevel="1" sizey="18">
       <scaling units="pump phase counts" expression="x*1+(0)" to_byte="(x-(0))/1" format="0" fineincrement="1" coarseincrement="10" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>601.5625</data>
         <data>800.78125</data>
         <data>1000</data>
@@ -2886,7 +2886,7 @@
         <data>14</data>
         <data>16</data>
       </table>
-      <table type="Static Y Axis" name="RPM" sizex="2">
+      <table type="Static Y Axis" name="Engine speed (rpm)" sizex="2">
         <data>2000</data>
         <data>3000</data>
       </table>
@@ -2894,7 +2894,7 @@
     </table>
     <table type="3D" name="Fuel Pump Valve Hold Duration Limit" category="Fueling / High Pressure Pump" storageaddress="0xed120" storagetype="uint16" endian="big" sizex="12" userlevel="1" sizey="6">
       <scaling units="ms" expression="x*0.004+(0)" to_byte="(x-(0))/0.004" format="0.0000" fineincrement="0.004" coarseincrement="0.04" />
-      <table type="Static X Axis" name="RPM" sizex="12">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="12">
         <data>101.5625</data>
         <data>250</data>
         <data>500</data>
@@ -2928,7 +2928,7 @@
         <data>14</data>
         <data>16</data>
       </table>
-      <table type="Static Y Axis" name="RPM" sizex="2">
+      <table type="Static Y Axis" name="Engine speed (rpm)" sizex="2">
         <data>2000</data>
         <data>3000</data>
       </table>
@@ -3473,7 +3473,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop Load Threshold 1" category="Fueling / Transition" storageaddress="0xcdfe4" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -3493,7 +3493,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop Load Threshold 2" category="Fueling / Transition" storageaddress="0xce01c" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -3513,7 +3513,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop Load Threshold 3" category="Fueling / Transition" storageaddress="0xce214" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -3533,7 +3533,7 @@
     </table>
     <table type="2D" name="Closed Loop Open Loop Load Threshold 4" category="Fueling / Transition" storageaddress="0xce24c" storagetype="float" endian="big" sizex="14" userlevel="1">
       <scaling units="load" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -3589,7 +3589,7 @@
     </table>
     <table type="2D" name="Idle Ignition Timing Adjustment Desired RPM Correction - In Gear" category="Idle" storageaddress="0xe06e4" storagetype="float" endian="big" sizex="11" userlevel="1">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Idle RPM Deviation (RPM)" sizex="11">
+      <table type="Static X Axis" name="Idle speed deviation (rpm)" sizex="11">
         <data>-250</data>
         <data>-200</data>
         <data>-150</data>
@@ -3606,7 +3606,7 @@
     </table>
     <table type="2D" name="Idle Ignition Timing Adjustment Desired RPM Correction - Neutral 1" category="Idle" storageaddress="0xe0768" storagetype="float" endian="big" sizex="16" userlevel="1">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Actual RPM Minus Idle Target (RPM)" sizex="16">
+      <table type="Static X Axis" name="Engine speed minus idle target (rpm)" sizex="16">
         <data>-500</data>
         <data>-450</data>
         <data>-400</data>
@@ -3628,7 +3628,7 @@
     </table>
     <table type="2D" name="Idle Ignition Timing Adjustment Desired RPM Correction - Neutral 2" category="Idle" storageaddress="0xe0710" storagetype="float" endian="big" sizex="11" userlevel="1">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Idle RPM Deviation (RPM)" sizex="11">
+      <table type="Static X Axis" name="Idle speed deviation (rpm)" sizex="11">
         <data>-250</data>
         <data>-200</data>
         <data>-150</data>
@@ -3645,7 +3645,7 @@
     </table>
     <table type="2D" name="Idle Ignition Timing Adjustment Desired RPM Correction - Neutral 3" category="Idle" storageaddress="0xe073c" storagetype="float" endian="big" sizex="11" userlevel="1">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Idle RPM Deviation (RPM)" sizex="11">
+      <table type="Static X Axis" name="Idle speed deviation (rpm)" sizex="11">
         <data>-250</data>
         <data>-200</data>
         <data>-150</data>
@@ -6075,7 +6075,7 @@
     </table>
     <table type="2D" name="MAF Calibration" category="Sensor Calibration" storageaddress="0xc0744" storagetype="float" endian="big" sizex="129" userlevel="1">
       <scaling units="lb/min" expression="x*0.13227735731092655+(0)" to_byte="(x-(0))/0.13227735731092655" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="MAF Voltage (V)" sizex="129">
+      <table type="Static X Axis" name="Mass airflow sensor voltage (V)" sizex="129">
         <data>0</data>
         <data>0.0390000008047</data>
         <data>0.0780000016093</data>
@@ -6234,7 +6234,7 @@
     </table>
     <table type="2D" name="High RPM Shift Retard - RPM" category="Shift Related" storageaddress="0xe308c" storagetype="float" endian="big" sizex="11" userlevel="1">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Engine RPM" sizex="11">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="11">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -6251,7 +6251,7 @@
     </table>
     <table type="3D" name="High RPM Shift Retard - RPM vs. Gear" category="Shift Related" storageaddress="0xe32bc" storagetype="float" endian="big" sizex="14" userlevel="1" sizey="6">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="Engine RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -6423,7 +6423,7 @@
     </table>
     <table type="3D" name="DBW Throttle Knock" category="Throttle Control" storageaddress="0xf1c38" storagetype="float" endian="big" sizex="15" userlevel="1" sizey="33">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -6479,7 +6479,7 @@
     </table>
     <table type="3D" name="DBW Throttle Normal" category="Throttle Control" storageaddress="0xf147c" storagetype="float" endian="big" sizex="15" userlevel="1" sizey="33">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -6535,7 +6535,7 @@
     </table>
     <table type="3D" name="DBW Throttle Overload" category="Throttle Control" storageaddress="0xf0cc0" storagetype="float" endian="big" sizex="15" userlevel="1" sizey="33">
       <scaling units="%" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="15">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="15">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
@@ -6591,7 +6591,7 @@
     </table>
     <table type="3D" name="Intake Cam Advance (VVT)" category="Valve Timing" storageaddress="0xe64cc" storagetype="float" endian="big" sizex="14" userlevel="1" sizey="32">
       <scaling units="deg" expression="x*1+(0)" to_byte="(x-(0))/1" format="0.0000" fineincrement="0.01" coarseincrement="1" />
-      <table type="Static X Axis" name="RPM" sizex="14">
+      <table type="Static X Axis" name="Engine speed (rpm)" sizex="14">
         <data>500</data>
         <data>1000</data>
         <data>1500</data>
